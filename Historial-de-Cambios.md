@@ -1,6 +1,4 @@
-Welcome to the Robot-Game wiki!
-
-Aquí abrá información sobre los cambios de la versiones de Robot Game y algunas cosas más!
+Aquí abra información sobre los cambios de la versiones de Robot Game y algunas cosas más!
 
 
 Robot Game Versión 0.0.1:
