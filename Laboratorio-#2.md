@@ -1,6 +1,6 @@
 # Laboratorio #2
  ### Diagrama de Clases - Versión 0.0.1
-  ![Diagrama](https://drive.google.com/file/d/1PWhOWQ2cT_aKS6wko3ifyscKGfifA7e1/view?usp=sharing)
+  ![Diagrama de Clases](https://github.com/Sprastrum/Robot-Game/blob/main/Robot_Game-0.0.6/Imagenes/Diagrama-0.0.1.png?raw=true)
 
 
  ### Evidencia
