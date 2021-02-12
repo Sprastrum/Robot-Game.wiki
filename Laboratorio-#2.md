@@ -1,8 +1,8 @@
 # Laboratorio #2
- ### Diagrama de Clases - Versión 0.0.1
+ ### Diagrama de Clases - Versión 0.0.1 - Final
   ![Diagrama-0.0.1](https://github.com/Sprastrum/Robot-Game/blob/main/Imagenes/Diagrama-0.0.1.png?raw=true)
 
- ### Diagrama de Clases - Versión 0.0.6
+ ### Diagrama de Clases - Versión 0.0.6 - Beta
   ![Diagrama-0.0.6](https://github.com/Sprastrum/Robot-Game/blob/main/Imagenes/Diagrama-0.0.6.png?raw=true)
 
  ### Nuevos Métodos
@@ -11,8 +11,9 @@
  - Con el método `detectBlockCollision` con el sistema ya elegido solo fue copiar y pegar, solo cambiando la clase que debe detectar.
  - Con el método `detectHome` era el mismo procedimiento anterior, pero cambiando la clase y el archivo de sonido.
  - Con el método `eatPizza` era casi igual, solo que esta vez desaparecía la clase Pizza, el archivo de sonido cambiaba y no se teletransportaba al Robot.
-
- ![Diagrama-0.0.6-Final](https://github.com/Sprastrum/Robot-Game/blob/main/Imagenes/Diagrama-0.0.6-Final.png?raw=true)
+ 
+ ### Diagrama de Clases - Versión 0.0.6 - Final
+  ![Diagrama-0.0.6-Final](https://github.com/Sprastrum/Robot-Game/blob/main/Imagenes/Diagrama-0.0.6-Final.png?raw=true)
 
  ### Evidencia
 [Video del juego](https://youtu.be/p55pONHoBcI)
