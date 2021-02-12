@@ -16,4 +16,6 @@
   ![Diagrama-0.0.6-Final](https://github.com/Sprastrum/Robot-Game/blob/main/Imagenes/Diagrama-0.0.6-Final.png?raw=true)
 
  ### Evidencia
-[Video del juego](https://youtu.be/p55pONHoBcI)
+ - ![Juego en Curso](https://github.com/Sprastrum/Robot-Game/blob/main/Imagenes/Robot_Game-0.0.6.jpeg?raw=true)
+
+ - [Video del juego](https://youtu.be/p55pONHoBcI)
